@@ -19,7 +19,7 @@ export default function AddUser() {
         try {
             setLoading(true);
 
-            await api.post("/admin/users", form);
+            await api.post("/admin/create-user", form);
 
             showAlert("success", "User Created");
 
